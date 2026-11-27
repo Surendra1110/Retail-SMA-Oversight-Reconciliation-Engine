@@ -1,0 +1,13 @@
+exception_category,risk_priority,exception_count,total_exposure_usd,avg_aging_days
+Cash Cashflow Break,P1 - Critical (Immediate Escalation),32,80260.7,5.8
+Cash Cashflow Break,P2 - High (Same-Day Resolution),8,23867.28,1.5
+Cash Cashflow Break,P3 - Standard (BAU Queue),10,15781.17,0.2
+Position Unit Break,P1 - Critical (Immediate Escalation),27,0.0,6.3
+Position Unit Break,P2 - High (Same-Day Resolution),5,0.0,2.0
+Position Unit Break,P3 - Standard (BAU Queue),8,0.0,0.6
+T+1 Settlement Fail,P1 - Critical (Immediate Escalation),48,1782839.37,5.4
+T+1 Settlement Fail,P2 - High (Same-Day Resolution),7,59042.03,1.0
+Tax-Lot Cost Basis Break,P1 - Critical (Immediate Escalation),23,38750.86,5.1
+Tax-Lot Cost Basis Break,P2 - High (Same-Day Resolution),2,2930.01,2.0
+Tax-Lot Cost Basis Break,P3 - Standard (BAU Queue),10,18478.77,0.7
+Unmatched Custodian Entry,P1 - Critical (Immediate Escalation),30,738210.04,5.5
